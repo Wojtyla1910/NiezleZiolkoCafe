@@ -23,7 +23,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mb-12">
             <Image
-              src="https://images.unsplash.com/photo-1495521821757-a1efb6729346?w=600&h=400&fit=crop"
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=400&fit=crop"
               alt="Nasza kawiarnia"
               width={600}
               height={400}

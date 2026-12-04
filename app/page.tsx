@@ -10,7 +10,7 @@ const featuredMenu = [
     description: 'Tradycyjna japońska matcha z mlekiem',
     price: 21,
     category: 'Matcha',
-    image: 'https://images.unsplash.com/photo-1571934811356-5cc061b6821b?w=400&h=300&fit=crop',
+    image: 'https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=400&h=300&fit=crop',
   },
   {
     name: 'Hojicha Latte',
@@ -112,7 +112,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
               <Image
-                src="https://images.unsplash.com/photo-1444253904435-c63d79207129?w=600&h=400&fit=crop"
+                src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600&h=400&fit=crop"
                 alt="O nas"
                 width={600}
                 height={400}
