@@ -3,8 +3,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'O Nas - Niezłe Ziółko',
-  description: 'Poznaj historię Niezłego Ziółka, naszą misję i wartości.',
+  title: 'O Nas – Melisa i Mak',
+  description: 'Poznaj historię kawiarni Melisa i Mak, naszą misję i wartości.',
 }
 
 export default function AboutPage() {
@@ -34,10 +34,10 @@ export default function AboutPage() {
                 Jak Się Zaczęło
               </h2>
               <p className="text-gray-600 mb-4 leading-relaxed">
-                Niezłe Ziółko powstało w 2018 roku z pomysłu nasze twórców, którzy podróżowali po świecie poszukując najlepszych kaw i ziół. Na jednej z wysp zamieszkanej przez zakonnice, odkryli pradawne receptury na aromatyczne mikstury, które od pokoleń były przygotowywane ręcznie.
+                Kawiarnia Melisa i Mak powstała w 2018 roku z pomysłu naszych twórców, którzy podróżowali po świecie, poszukując najlepszych kaw i ziół. Na jednej z wysp, zamieszkanej przez zakonnice, odkryli pradawne receptury na aromatyczne mikstury, które od pokoleń były przygotowywane ręcznie.
               </p>
               <p className="text-gray-600 mb-4 leading-relaxed">
-                Zainspirrowani tą tradycją oraz naturalnym spokojem miejsca, postanowili stworzyć kawę, gdzie każdy może poczuć tę samą magię – połączenie natury, tradycji i współczesności.
+                Zainspirowani tą tradycją oraz naturalnym spokojem miejsca, postanowili stworzyć kawiarnię, gdzie każdy może poczuć tę samą magię – połączenie natury, tradycji i współczesności.
               </p>
             </div>
           </div>
@@ -51,7 +51,7 @@ export default function AboutPage() {
               {[
                 {
                   title: 'Naturalność',
-                  description: 'Wszystkie nasze ziołę i kawy pochodzą ze zweryfikowanych źródeł. Żadnych sztucznych dodatków.',
+                  description: 'Wszystkie nasze zioła i kawy pochodzą ze zweryfikowanych źródeł. Żadnych sztucznych dodatków.',
                   icon: '🌿',
                 },
                 {
@@ -89,12 +89,12 @@ export default function AboutPage() {
               {
                 name: 'Magda',
                 role: 'Współzałożycielka & Barista',
-                bio: 'Pasjonata kaw specialty z 10-letnim doświadczeniem.',
+                bio: 'Pasjonatka kaw specialty z 10-letnim doświadczeniem.',
               },
               {
                 name: 'Łukasz',
                 role: 'Współzałożyciel & Chef',
-                bio: 'Kucharz krawiowy z miłością do naturalnych smaków.',
+                bio: 'Kreatywny kucharz z miłością do naturalnych smaków.',
               },
             ].map((member) => (
               <div key={member.name} className="bg-white p-6 rounded-lg shadow-sm text-center">
@@ -115,13 +115,13 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto">
           <h2 className="font-serif text-3xl font-bold mb-4">Chcesz Nas Odwiedzić?</h2>
           <p className="text-lg text-gray-100 mb-8">
-            Zaproszamy Cię do naszego przytulnego lokalu. Czekamy na Ciebie!
+            Zapraszamy Cię do naszego przytulnego lokalu. Czekamy na Ciebie!
           </p>
           <Link
-            href="/reservations"
+            href="/menu"
             className="inline-block bg-herb-green hover:bg-herb-light text-white px-10 py-4 rounded-lg font-bold transition-colors"
           >
-            Zarezerwuj Stolik
+            Zobacz Menu
           </Link>
         </div>
       </section>

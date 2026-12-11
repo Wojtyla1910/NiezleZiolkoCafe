@@ -7,7 +7,7 @@ import { useState } from 'react'
 
 const contactSchema = z.object({
   name: z.string().min(2, 'Imię musi mieć co najmniej 2 znaki'),
-  email: z.string().email('Podaj prawidłowy email'),
+  email: z.string().email('Podaj prawidłowy adres e-mail'),
   message: z.string().min(10, 'Wiadomość musi mieć co najmniej 10 znaków'),
 })
 
@@ -26,8 +26,9 @@ export default function ContactForm() {
 
   const onSubmit = async (data: ContactFormData) => {
     try {
-      console.log('Contact data:', data)
-      await new Promise(resolve => setTimeout(resolve, 1000))
+      // Concept project: the form does not send or store any data.
+      void data
+      await new Promise(resolve => setTimeout(resolve, 600))
       setSubmitted(true)
       reset()
       setTimeout(() => setSubmitted(false), 5000)
@@ -40,7 +41,7 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit(onSubmit)} className="bg-white p-6 sm:p-8 rounded-lg shadow-md max-w-2xl mx-auto">
       {submitted && (
         <div className="mb-6 p-4 bg-green-50 text-green-700 rounded-lg">
-          ✓ Wiadomość wysłana! Odpowiemy najszybciej jak się da.
+          To projekt koncepcyjny Webbly – formularz działa tylko pokazowo i nie wysyła wiadomości.
         </div>
       )}
 
@@ -59,7 +60,7 @@ export default function ContactForm() {
 
       <div className="mb-4">
         <label className="block text-sm font-medium text-herb-dark mb-1">
-          Email
+          E-mail
         </label>
         <input
           {...register('email')}

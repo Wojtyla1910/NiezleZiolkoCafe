@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="font-serif font-bold text-lg mb-4">Niezłe Ziółko</h3>
+            <h3 className="font-serif font-bold text-lg mb-4">Melisa i Mak</h3>
             <p className="text-sm text-gray-300">
               Naturalna kawiarnia z najlepszymi ziołami, kawą oraz matchą w mieście.
             </p>
@@ -33,23 +33,15 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact */}
+          {/* Concept project */}
           <div>
-            <h4 className="font-semibold mb-4">Kontakt</h4>
-            <p className="text-sm mb-2">
-              <a href="tel:+48123456789" className="hover:text-warm-beige transition-colors">
-                +48 576 788 669
-              </a>
+            <h4 className="font-semibold mb-4">Projekt koncepcyjny</h4>
+            <p className="text-sm text-gray-300 mb-2">
+              Strona demonstracyjna przygotowana przez Webbly z własnej inicjatywy. Nie jest oficjalną stroną lokalu i nie powstała na jego zlecenie.
             </p>
-            <p className="text-sm mb-2">
-              <a href="mailto:info@niebleziolko.pl" className="hover:text-warm-beige transition-colors">
-                info@niebleziolko.pl
-              </a>
-            </p>
-            <p className="text-sm">
-              Bohaterów Monte Cassino 5A,<br />
-              15-873 Białystok
-            </p>
+            <a href="https://webblystudio.pl/" className="text-sm underline underline-offset-2 hover:text-warm-beige transition-colors">
+              webblystudio.pl
+            </a>
           </div>
         </div>
 
@@ -57,16 +49,11 @@ export default function Footer() {
         <div className="border-t border-herb-light pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-sm text-gray-300">
-              © 2026 Niezłe Ziółko Cafe. Wszystkie prawa zastrzeżone.
+              Projekt koncepcyjny strony kawiarni – Webbly, 2026.
             </p>
-            <div className="flex gap-4">
-              <a href="https://www.instagram.com/niezle_ziolko_cafe" className="text-gray-300 hover:text-warm-beige transition-colors">
-                Instagram
-              </a>
-              <a href="https://www.facebook.com/niezle_ziolko_cafe" className="text-gray-300 hover:text-warm-beige transition-colors">
-                Facebook
-              </a>
-            </div>
+            <a href="https://webblystudio.pl/" className="text-sm text-gray-300 hover:text-warm-beige transition-colors">
+              Zaprojektowane przez Webbly
+            </a>
           </div>
         </div>
       </div>

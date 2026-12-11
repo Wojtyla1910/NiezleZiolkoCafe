@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
-  title: 'Kontakt - Niezłe Ziółko',
-  description: 'Skontaktuj się z nami. Odpowiadamy na wszystkie pytania.',
+  title: 'Kontakt – Melisa i Mak',
+  description: 'Podstrona kontaktowa w projekcie koncepcyjnym Webbly. To nie jest oficjalna strona lokalu.',
 }
 
 export default function ContactPage() {
@@ -28,25 +28,13 @@ export default function ContactPage() {
               </h2>
 
               <div className="space-y-6 mb-8">
-                <div>
-                  <h3 className="font-bold text-herb-dark mb-2">Adres</h3>
-                  <p className="text-gray-600">
-                    Bohaterów Monte Cassino 5A,<br />
-                    15-873 Białystok
+                <div className="bg-herb-light p-4 rounded-lg">
+                  <h3 className="font-bold text-herb-dark mb-2">Projekt koncepcyjny</h3>
+                  <p className="text-herb-dark">
+                    Ta strona to projekt koncepcyjny przygotowany przez Webbly z własnej inicjatywy. Nie jest oficjalną stroną lokalu, dlatego nie podajemy tu adresu, telefonu ani e-maila.
                   </p>
-                </div>
-
-                <div>
-                  <h3 className="font-bold text-herb-dark mb-2">Telefon</h3>
-                  <a href="tel:+48123456789" className="text-herb-green hover:text-herb-dark font-semibold">
-                    +48 576 788 669
-                  </a>
-                </div>
-
-                <div>
-                  <h3 className="font-bold text-herb-dark mb-2">Email</h3>
-                  <a href="mailto:info@niebleziolko.pl" className="text-herb-green hover:text-herb-dark font-semibold">
-                    info@niebleziolko.pl
+                  <a href="https://webblystudio.pl/" className="inline-block mt-2 text-herb-dark hover:text-herb-green font-semibold underline underline-offset-2">
+                    Zobacz webblystudio.pl →
                   </a>
                 </div>
 
@@ -61,34 +49,12 @@ export default function ContactPage() {
 
                 <div className="bg-herb-light p-4 rounded-lg">
                   <p className="text-herb-dark font-semibold">
-                    Nie prowadzimy rezerwacji – zapraszamy bezpośrednio do lokalu.
+                    Formularz obok działa tylko pokazowo – nie wysyła wiadomości.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="font-bold text-herb-dark mb-2">Obserwuj Nas</h3>
-                  <div className="flex gap-4">
-                    <a href="https://www.instagram.com/niezle_ziolko_cafe" className="text-herb-green hover:text-herb-dark font-semibold">
-                      Instagram
-                    </a>
-                    <a href="#" className="text-herb-green hover:text-herb-dark font-semibold">
-                      Facebook
-                    </a>
-                  </div>
-                </div>
               </div>
 
-              {/* Embedded Map */}
-              <div className="rounded-lg overflow-hidden shadow-lg">
-                <iframe
-                  width="100%"
-                  height="300"
-                  style={{ border: 0 }}
-                  loading="lazy"
-                  allowFullScreen
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2393.7373431858023!2d23.1380889!3d53.1328604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ffd8f0599e31d%3A0xbedc5dd0b4b3c6e5!2zTmllesWCZSBaacOzxYJrbyBDYWZl!5e0!3m2!1spl!2spl!4v1775568300733!5m2!1spl!2spl"
-                />
-              </div>
             </div>
 
             {/* Contact Form */}
