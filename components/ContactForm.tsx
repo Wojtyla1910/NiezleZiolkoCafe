@@ -26,8 +26,9 @@ export default function ContactForm() {
 
   const onSubmit = async (data: ContactFormData) => {
     try {
-      console.log('Contact data:', data)
-      await new Promise(resolve => setTimeout(resolve, 1000))
+      // Concept project: the form does not send or store any data.
+      void data
+      await new Promise(resolve => setTimeout(resolve, 600))
       setSubmitted(true)
       reset()
       setTimeout(() => setSubmitted(false), 5000)
@@ -40,7 +41,7 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit(onSubmit)} className="bg-white p-6 sm:p-8 rounded-lg shadow-md max-w-2xl mx-auto">
       {submitted && (
         <div className="mb-6 p-4 bg-green-50 text-green-700 rounded-lg">
-          ✓ Wiadomość wysłana! Odpowiemy najszybciej jak się da.
+          To projekt koncepcyjny Webbly – formularz działa tylko pokazowo i nie wysyła wiadomości.
         </div>
       )}
 

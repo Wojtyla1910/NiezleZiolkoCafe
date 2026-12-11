@@ -3,19 +3,20 @@ import { Analytics } from '@vercel/analytics/react'
 import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import ConceptBanner from '@/components/ConceptBanner'
 
 export const metadata: Metadata = {
-  title: 'Niezłe Ziółko Cafe - Kawiarnia & Bistro',
-  description: 'Naturalna kawiarnia z aromatycznymi ziołami, specjalnościowymi kawami i pysznymi śniadaniami. Zapraszamy do odwiedzenia naszego lokalu!',
-  keywords: 'kawiarnia, bistro, kawa specialty, śniadania, ziołowe napoje, Warsaw',
+  title: 'Niezłe Ziółko Cafe – projekt koncepcyjny Webbly',
+  description: 'Projekt koncepcyjny strony kawiarni przygotowany przez Webbly z własnej inicjatywy. To nie jest oficjalna strona lokalu.',
+  robots: {
+    index: false,
+    follow: true,
+  },
   openGraph: {
-    title: 'Niezłe Ziółko - Kawiarnia & Bistro',
-    description: 'Naturalna kawiarnia z aromatycznymi ziołami, specjalnościowymi kawami i pysznymi śniadaniami.',
+    title: 'Niezłe Ziółko Cafe – projekt koncepcyjny Webbly',
+    description: 'Projekt koncepcyjny strony kawiarni przygotowany przez Webbly. To nie jest oficjalna strona lokalu.',
     type: 'website',
     locale: 'pl_PL',
-  },
-  alternates: {
-    canonical: 'https://niebleziolko.pl',
   },
 }
 
@@ -35,6 +36,7 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-warm-cream text-gray-900 font-sans">
+        <ConceptBanner />
         <Navbar />
         {children}
         <Footer />

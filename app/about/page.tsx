@@ -118,10 +118,10 @@ export default function AboutPage() {
             Zaproszamy Cię do naszego przytulnego lokalu. Czekamy na Ciebie!
           </p>
           <Link
-            href="/reservations"
+            href="/menu"
             className="inline-block bg-herb-green hover:bg-herb-light text-white px-10 py-4 rounded-lg font-bold transition-colors"
           >
-            Zarezerwuj Stolik
+            Zobacz Menu
           </Link>
         </div>
       </section>

@@ -52,17 +52,17 @@ const featuredMenu = [
 const testimonials = [
   {
     quote: 'Najlepsza kawa w mieście! Atmosfera jest niesamowita, a zespół zawsze miły.',
-    author: 'Anna K.',
+    author: 'Przykładowa opinia 1',
     rating: 5,
   },
   {
     quote: 'Uwielbiam ziołowe napoje. Czuję się tu jak w domu.',
-    author: 'Piotr W.',
+    author: 'Przykładowa opinia 2',
     rating: 5,
   },
   {
     quote: 'Matcha jest pyszna, a ceny rozsądne. Polecam!',
-    author: 'Maria Z.',
+    author: 'Przykładowa opinia 3',
     rating: 5,
   },
 ]
@@ -144,8 +144,11 @@ export default function Home() {
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-6xl mx-auto">
           <h2 className="font-serif text-4xl font-bold text-herb-dark mb-12 text-center">
-            Co Mówią Nasi Goście
+            Przykładowe Opinie Gości
           </h2>
+          <p className="text-center text-gray-600 -mt-8 mb-10">
+            Treść demonstracyjna – to nie są prawdziwe opinie.
+          </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {testimonials.map((testimonial) => (
