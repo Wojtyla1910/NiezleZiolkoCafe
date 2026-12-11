@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="font-serif font-bold text-lg mb-4">Niezłe Ziółko</h3>
+            <h3 className="font-serif font-bold text-lg mb-4">Melisa i Mak</h3>
             <p className="text-sm text-gray-300">
               Naturalna kawiarnia z najlepszymi ziołami, kawą oraz matchą w mieście.
             </p>

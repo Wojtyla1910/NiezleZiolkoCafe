@@ -6,14 +6,14 @@ import Footer from '@/components/Footer'
 import ConceptBanner from '@/components/ConceptBanner'
 
 export const metadata: Metadata = {
-  title: 'Niezłe Ziółko Cafe – projekt koncepcyjny Webbly',
+  title: 'Melisa i Mak – projekt koncepcyjny Webbly',
   description: 'Projekt koncepcyjny strony kawiarni przygotowany przez Webbly z własnej inicjatywy. To nie jest oficjalna strona lokalu.',
   robots: {
     index: false,
     follow: true,
   },
   openGraph: {
-    title: 'Niezłe Ziółko Cafe – projekt koncepcyjny Webbly',
+    title: 'Melisa i Mak – projekt koncepcyjny Webbly',
     description: 'Projekt koncepcyjny strony kawiarni przygotowany przez Webbly. To nie jest oficjalna strona lokalu.',
     type: 'website',
     locale: 'pl_PL',

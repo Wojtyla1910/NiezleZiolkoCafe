@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
-  title: 'Kontakt – projekt koncepcyjny Webbly',
+  title: 'Kontakt – Melisa i Mak',
   description: 'Podstrona kontaktowa w projekcie koncepcyjnym Webbly. To nie jest oficjalna strona lokalu.',
 }
 

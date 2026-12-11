@@ -19,10 +19,10 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <div className="w-8 h-8 bg-herb-green rounded-full flex items-center justify-center">
-              <span className="text-white font-serif font-bold text-sm">Z</span>
+              <span className="text-white font-serif font-bold text-sm">M</span>
             </div>
             <span className="font-serif font-bold text-lg hidden sm:inline text-herb-dark">
-              Niezłe Ziółko Cafe
+              Melisa i Mak
             </span>
           </Link>
 

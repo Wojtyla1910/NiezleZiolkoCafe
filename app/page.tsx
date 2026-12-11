@@ -72,9 +72,9 @@ export default function Home() {
     <main>
       {/* Hero */}
       <Hero
-        title="Niezłe Ziółko Cafe"
+        title="Melisa i Mak"
         subtitle="Naturalna kawiarnia pełna aromatów, herbat i naturalnych smaków. Twoim domem poza domem."
-        backgroundImage="https://www.whitemad.pl/wp-content/uploads/2022/09/paradiso.png"
+        backgroundImage="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=1600&h=900&fit=crop"
       />
 
       {/* Featured Menu */}
@@ -124,10 +124,10 @@ export default function Home() {
                 Nasza Historia
               </h2>
               <p className="text-gray-600 mb-4">
-                Niezłe Ziółko powstało z pasji do naturnych smaków i dobrej kawy. Wierzymy, że każdą filiżankę powinien towarzyszyć uśmiech i komfortowa atmosfera.
+                Kawiarnia Melisa i Mak powstała z pasji do naturalnych smaków i dobrej kawy. Wierzymy, że każdej filiżance powinien towarzyszyć uśmiech i komfortowa atmosfera.
               </p>
               <p className="text-gray-600 mb-6">
-                Wszystkie nasze ziółka pochodzą z certyfikowanych źródeł. Kofę importujemy z małych plantacji, gdzie znamy każdego producenta.
+                Wszystkie nasze ziółka pochodzą z certyfikowanych źródeł. Kawę importujemy z małych plantacji, gdzie znamy każdego producenta.
               </p>
               <Link
                 href="/about"
@@ -165,7 +165,7 @@ export default function Home() {
             Odwiedź nas już dziś
           </h2>
           <p className="text-lg text-gray-100 mb-8">
-            Jesteśmy otwarci codziennie - zapraszamy na pyszną kawę i zioła!
+            Jesteśmy otwarci codziennie – zapraszamy na pyszną kawę i zioła!
           </p>
           <Link
             href="/menu"
